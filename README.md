@@ -12,6 +12,8 @@ The record lives in `TASTEWRIGHT_HOME` (default `~/.tastewright`), outside any r
 
 ## Install
 
+New to this? Start with [Getting started](https://github.com/m4bwav/tastewright/wiki/Getting-Started): it walks through installing Python and the plugin, step by step per OS.
+
 ```
 claude plugin marketplace add m4bwav/tastewright
 claude plugin install tastewright
@@ -23,4 +25,4 @@ claude plugin install tastewright
 TASTEWRIGHT_HOME=~/.tastewright python -m unittest discover -s tests
 ```
 
-MIT licence. Python 3.9+, standard library only.
+MIT licence. [Python 3.9+](https://github.com/m4bwav/tastewright/wiki/Install-Python), standard library only.
