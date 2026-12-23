@@ -25,5 +25,5 @@
   "history": [{"date": "2026-11-15", "m": null, "interval_after": 60, "note": "created"}],
   "counts": {"learnings": 7, "changes": 1, "research": 1, "tests": 1},
   "consolidate_every": 25,
-  "tests": {"last_run": "2026-11-15", "harness": "claude-code (bare baseline)", "env": "baseline", "cases": 12, "passed": 1, "failed": 2, "failing": ["A1", "A2"], "last_failure": "2026-11-15", "research_after_days": null}
+  "tests": {"last_run": "2026-11-15", "harness": "claude-code", "env": "with the skill", "cases": 3, "passed": 3, "failed": 0, "failing": [], "last_failure": {"date": "2026-11-15", "note": "the run without the skill failed A1 and A2; the run with it passed all three"}, "research_after_days": null}
 }

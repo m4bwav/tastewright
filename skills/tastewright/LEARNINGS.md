@@ -1,5 +1,7 @@
 # Learnings: tastewright
 
+Related: [SKILL.md](SKILL.md), [RESEARCH.md](RESEARCH.md), [CHANGELOG.md](CHANGELOG.md), [TESTS.md](TESTS.md).
+
 General lessons only. Lessons about one owner's taste live in the private home (`TASTEWRIGHT_HOME/taste.md`), never here.
 
 - L-001 `record-outside-repo` (2026-11-15): with no known home, a bare model writes taste notes into the working folder or the film repository. The record needs a fixed home outside any repository. Source: baseline evals A1, A2 (plugin-backlog learning-gap/tastewright-evals.md).

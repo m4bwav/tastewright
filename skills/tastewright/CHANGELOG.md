@@ -1,5 +1,7 @@
 # Changelog: tastewright
 
+Related: [SKILL.md](SKILL.md), [RESEARCH.md](RESEARCH.md), [LEARNINGS.md](LEARNINGS.md), [TESTS.md](TESTS.md).
+
 ## 0.1.1 (2026-11-15)
 
 - README banner; first public release.
