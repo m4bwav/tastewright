@@ -1,5 +1,29 @@
 # Research: tastewright
 
+Related: [CHANGELOG.md](CHANGELOG.md), [LEARNINGS.md](LEARNINGS.md), [TESTS.md](TESTS.md).
+
+## Search plan
+
+Four tracks; every refresh runs at least one query on each, limited to the time since the last check (`<year>` is the current one).
+
+Subject (what a person likes, and how to write it down):
+
+- arXiv, newest first: `http://export.arxiv.org/api/query?search_query=abs:aesthetic+AND+abs:preference+AND+abs:personalized&sortBy=submittedDate&sortOrder=descending&max_results=25`
+- `preference elicitation pairwise few comparisons images <year>`
+
+Tooling (what already keeps a taste record):
+
+- Commits of `krispuckett/prefer`; `path:SKILL.md taste` on GitHub code search; `https://registry.modelcontextprotocol.io/v0/servers?search=taste`
+
+Practice (people who give an agent their taste):
+
+- `teach AI my design taste examples rejected why <year>`
+
+Testing (does the record predict the next pick):
+
+- Hide the newest picks, predict them from the older ones, count the hits against chance
+- `personalized reward model few examples evaluation <year>`
+
 ## 2026-11-15 (created)
 
 - Prior art: krispuckett/prefer mines chat transcripts for UI design rules and writes a taste skill; text only, no media picks, no askwright. Not duplicated.
