@@ -202,19 +202,19 @@ def cmd_where(_a):
 def main(argv=None):
     p = argparse.ArgumentParser(prog="tw.py")
     sp = p.add_subparsers(dest="cmd", required=True)
-    sp.add_parser("where")
-    ad = sp.add_parser("add")
+    sp.add_parser("where", help="the record file, how many verdicts it holds, and the sibling records found")
+    ad = sp.add_parser("add", help="record one verdict")
     for k in ("medium", "work", "item", "verdict"):
         ad.add_argument("--" + k, required=True)
     for k in ("words", "over", "file", "source", "date"):
         ad.add_argument("--" + k)
     ad.add_argument("--weak", action="store_true")
-    im = sp.add_parser("import")
+    im = sp.add_parser("import", help="take the verdicts from answered askwright sets")
     im.add_argument("dirs", nargs="+")
     im.add_argument("--medium", required=True)
     im.add_argument("--work")
     im.add_argument("--dry-run", action="store_true")
-    sh = sp.add_parser("show")
+    sh = sp.add_parser("show", help="list verdicts, by medium or work")
     sh.add_argument("--medium")
     sh.add_argument("--work")
     sh.add_argument("--siblings", action="store_true")
