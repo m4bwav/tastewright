@@ -19,6 +19,8 @@ claude plugin marketplace add m4bwav/tastewright
 claude plugin install tastewright
 ```
 
+Google Antigravity: `agy plugin install https://github.com/m4bwav/tastewright`.
+
 ## Tests
 
 ```
